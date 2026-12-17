@@ -6,7 +6,7 @@ ssssdj 的 FF14 Dalamud 第三方插件仓库。**仓库地址只需添加一次
 
 | 插件 | 用途 | 运行环境 | 使用说明 | 下载 |
 | --- | --- | --- | --- | --- |
-| [WeType IME Compat](https://github.com/ssssdj/WeTypeImeCompat) | 减少长按移动键后聊天框中的微信输入法残留拼音 | Windows x64、Dalamud API 15 | [首次使用与设置](https://github.com/ssssdj/WeTypeImeCompat#首次使用) | [最新版](https://github.com/ssssdj/WeTypeImeCompat/releases/latest) · [v0.5.6.0 ZIP](https://github.com/ssssdj/WeTypeImeCompat/releases/download/v0.5.6.0/WeTypeImeCompat-v0.5.6.0.zip) |
+| [WeType IME Compat](https://github.com/ssssdj/WeTypeImeCompat) | 减少游戏操作时按下的字母在输入框中的残留 | Windows x64、Dalamud API 15 | [首次使用与设置](https://github.com/ssssdj/WeTypeImeCompat#首次使用) | [最新版](https://github.com/ssssdj/WeTypeImeCompat/releases/latest) · [v0.5.7.0 ZIP](https://github.com/ssssdj/WeTypeImeCompat/releases/download/v0.5.7.0/WeTypeImeCompat-v0.5.7.0.zip) |
 
 ## 在线安装（推荐）
 
