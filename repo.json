@@ -3,15 +3,15 @@
     "Author": "ssssdj",
     "Name": "WeType IME Compat",
     "InternalName": "WeTypeImeCompat",
-    "AssemblyVersion": "0.5.7.0",
+    "AssemblyVersion": "0.5.8.0",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "Punchline": "减少游戏操作时按下的字母在输入框中的残留",
     "IconUrl": "https://raw.githubusercontent.com/ssssdj/WeTypeImeCompat/main/icon.png",
     "Description": "在游戏中按字母键移动或施放技能后，打开聊天框或其他输入框时可能会出现之前按过的字母。本插件最初为微信输入法开发，也可能适用于其他有类似字母残留问题的输入法。默认仅对微信输入法生效。输入 /wetypeime，在 Isolate 模式下选择「指定输入法」即可添加其他输入法。插件无法解决输入法本身的组字、候选词或上屏问题。",
     "RepoUrl": "https://github.com/ssssdj/WeTypeImeCompat",
-    "DownloadLinkInstall": "https://github.com/ssssdj/WeTypeImeCompat/releases/download/v0.5.7.0/WeTypeImeCompat-v0.5.7.0.zip",
-    "DownloadLinkUpdate": "https://github.com/ssssdj/WeTypeImeCompat/releases/download/v0.5.7.0/WeTypeImeCompat-v0.5.7.0.zip",
-    "LastUpdate": 1797507139
+    "DownloadLinkInstall": "https://github.com/ssssdj/WeTypeImeCompat/releases/download/v0.5.8.0/WeTypeImeCompat-v0.5.8.0.zip",
+    "DownloadLinkUpdate": "https://github.com/ssssdj/WeTypeImeCompat/releases/download/v0.5.8.0/WeTypeImeCompat-v0.5.8.0.zip",
+    "LastUpdate": 1797606252
   }
 ]
