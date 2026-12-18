@@ -8,6 +8,8 @@ ssssdj 的 FF14 Dalamud 第三方插件仓库。**仓库地址只需添加一次
 | --- | --- | --- | --- | --- |
 | [WeType IME Compat](https://github.com/ssssdj/WeTypeImeCompat) | 减少游戏操作时按下的字母在输入框中的残留 | Windows x64、Dalamud API 15 | [首次使用与设置](https://github.com/ssssdj/WeTypeImeCompat#首次使用) | [最新版](https://github.com/ssssdj/WeTypeImeCompat/releases/latest) · [v0.5.7.0 ZIP](https://github.com/ssssdj/WeTypeImeCompat/releases/download/v0.5.7.0/WeTypeImeCompat-v0.5.7.0.zip) |
 
+WeType IME Compat 最初为微信输入法开发，也可能适用于其他有类似字母残留问题的输入法。默认仅对微信输入法生效。
+
 ## 在线安装（推荐）
 
 1. 在游戏聊天框输入 `/xlsettings`，打开「插件 → 自定义插件仓库」。
